@@ -2,7 +2,7 @@
 
 Este capítulo é destinado a apresentar alguns exemplos de módulos interruptores bolados pela equipe do Possibilita. Cada uma das seções seguintes vão apresentar uma alternativa aos botões do mouse.
 
-**AVISO**: Os módulos se conectam à um mouse adaptado conforme descrito nas [https://github.com/sensesunb/Possibilita_Projetos/wiki/Primeiras-Ideias](Primeiras Ideias). 
+**AVISO**: Os módulos se conectam à um mouse adaptado conforme descrito nas [Primeiras Ideias](https://github.com/sensesunb/Possibilita_Projetos/wiki/Primeiras-Ideias).
 
 **Os Modulos só irão funcionar caso a adaptação do mouse tenha sido realizada com sucesso.**
 
