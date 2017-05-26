@@ -1,5 +1,3 @@
-# Primeiras Ideias
-
 O primeiro passo para decidir qual modelo de mouse seria feito foi pesquisar os diversos modelos já existentes. A partir disso, cada membro poderia propor os designs que achassem mais interessantes para o projeto.
 
 Alguns dos designs propostos e comentados foram:
