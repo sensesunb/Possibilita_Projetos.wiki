@@ -5,7 +5,7 @@
 * [Etapas de Construção do Mouse](https://github.com/sensesunb/Possibilita_Projetos/wiki/Etapas-de-Constru%C3%A7%C3%A3o-do-Mouse)
 
 **Módulos Acionadores do Mouse**
-* [Introdução](https://github.com/sensesunb/Possibilita_Projetos/wiki/Intro)
+* [Introdução](https://github.com/sensesunb/Possibilita_Projetos/wiki/Introdução)
 * [Interruptor com Papel Panamá]()
 * [Interruptores Comerciais]()
 * [Botão com Acabamento em Madeira]()
