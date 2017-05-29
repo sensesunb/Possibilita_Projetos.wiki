@@ -19,9 +19,7 @@
 Praticamente todos os nossos trabalhos no mouse serão realizados na placa de circuito impressa (PCB), portanto o primeiro passo é a abertura do dispositivo.
 
 <p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/mouse.jpg?raw=true" width="500">
-</p>
-
-<p align="center"> Mouse com a tampa desencaixada </p>
+</p><p align="center"> Mouse com a tampa desencaixada </p>
 
     	
 <p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/mouse_aberto_a.jpg?raw=true" width="500">
