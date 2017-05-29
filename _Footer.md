@@ -1,1 +1,1 @@
-Projeto Possibilita - Senses/EMBS
+Projeto Possibilita - Mouse Adaptado - Senses/EMBS - IEEE Engineering in Medicine and Biology Society Chapter of University of Brasília
