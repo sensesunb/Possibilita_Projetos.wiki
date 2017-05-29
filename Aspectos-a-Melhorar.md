@@ -1,0 +1,3 @@
+Um dos principais aspectos que faltam ao projeto é uma adaptação ao movimento de scroll do mouse (o movimento de deslizar para cima e para baixo as páginas de navegação). Todos os mouses atuais utilizam o mesmo mecanismo de scroll, que é patenteado. Não conseguimos, para essa primeira versão, decodificar o funcionamento de tal mecanismo e, por isso, não há alternativa para a função do scroll, no momento. 
+
+O encaixe do mouse deve ser melhor feito, caso o uso seja nos pés. Pesquisando em uma das referências do Ayuda para Todos, foi utilizado uma lixa de pé, colada no corpo do mouse para melhor aderência aos pés.
