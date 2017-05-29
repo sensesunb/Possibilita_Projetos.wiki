@@ -79,6 +79,10 @@ Este teste tem, como objetivo, verificar quais dos terminais do botão são cone
      * Caso, ao apertar o botão, o valor se reduza para 0, são estes os terminais que procuramos.
      * Recomenda-se marcá-los com a caneta, ou alguma fita adesiva;
 
+***
+
+# Figuras
+
 <p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/int_madeira_vistainterna.jpg?raw=true" width="500">
 </p><p align="center"> Vista interna do botão com acabamento em madeira. Na imagem, pode-se notar o posicionamento dos furos em ambas as placas. Atenção também para a disposição do interruptor e da espuma na placa base à esquerda. </p>
 
