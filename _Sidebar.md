@@ -2,7 +2,7 @@
 
 **Adaptando o Mouse**
 * [Primeiras Ideias](https://github.com/sensesunb/Possibilita_Projetos/wiki/Primeiras-Ideias) 
-* [Etapas de Construção do Mouse](https://github.com/sensesunb/Possibilita_Projetos/wiki/Etapas-de-Constru%C3%A7%C3%A3o-do-Mouse)
+* [Construção do Mouse utilizando P2](https://github.com/sensesunb/Possibilita_Projetos/wiki/Etapas-de-Constru%C3%A7%C3%A3o-do-Mouse)
 
 **Módulos Acionadores do Mouse**
 * [Introdução](https://github.com/sensesunb/Possibilita_Projetos/wiki/Introdução)
