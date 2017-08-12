@@ -80,3 +80,24 @@ botões.
 </p>
 
 <p align="center"> Parte posterior da PCB do mouse com os botões removidos </p>
+
+**4. Soldagem dos fios**
+
+Nessa etapa é necessário cortar as pontas do cabo/extensão USB e descascar o cabo para ter acesso aos quatro fios internos. A figura abaixo mostra o cabo USB já descascado.
+
+<p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/Fios%20descascados.jpg" width="500">
+</p>
+
+<p align="center"> Cabo USB descascado </p>
+
+Para adicionar os botões externos, separaram-se dois pares de cores dos fios internos do cabo USB. Na foto abaixo o fio branco e o verde fizeram o primeiro par e o fio laranja e o azul fizeram o segundo. Escolheu-se um par de cores e os dois fios desse par foram soldados nos terminais de um botão do mouse. Depois repetiu-se o processo para o segundo botão. As imagens abaixo mostram os fios soldados nos terminais da placa do mouse.
+
+<p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/PCB%20com%20fios.jpg" width="500">
+</p>
+
+<p align="center"> Placa do mouse com os fios soldados</p>
+
+<p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/Detalhe%20Solda.jpg" width="500">
+</p>
+
+<p align="center"> Detalhe da solda dos fios </p>
