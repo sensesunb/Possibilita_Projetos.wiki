@@ -9,6 +9,7 @@
 * Sugador de solda
 * Lixa
 * Chaves de fenda ou philips
+* Descascador de fios ou estilete
 	
 ## Procedimento
 
