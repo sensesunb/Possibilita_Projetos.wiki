@@ -115,3 +115,10 @@ Por fim, basta remontar o mouse, primeiramente posicionando o prisma ótico, dep
 </p>
 
 <p align="center"> Remontando o mouse </p>
+
+Após essa etapa, pode-se escolher uma das abordagens feitas para fazer um interruptor. Na foto abaixo, utilizou-se o interruptor com base feita em papel panamá.
+
+<p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/Montagem%20Completa.jpg" width="500">
+</p>
+
+<p align="center"> Montagem finalizada com interruptor papel panamá </p>
