@@ -101,3 +101,17 @@ Para adicionar os botões externos, separaram-se dois pares de cores dos fios in
 </p>
 
 <p align="center"> Detalhe da solda dos fios </p>
+
+Prenderam-se as pontas dos pares correspondentes à um interruptor, como mostrado na imagem abaixo.
+
+<p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/Interruptores%20com%20fios.jpg" width="500">
+</p>
+
+<p align="center"> Interruptores de campainha com os fios presos </p>
+
+Por fim, basta remontar o mouse, primeiramente posicionando o prisma ótico, depois colocando a placa de circuito impresso com cuidado e por último encaixando a tampa superior do mouse (coloque o parafuso de volta caso o mouse tenha um).
+
+<p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/Remontando.jpg" width="500">
+</p>
+
+<p align="center"> Remontando o mouse </p>
