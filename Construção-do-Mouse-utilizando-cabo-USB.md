@@ -52,7 +52,7 @@ Especificamente no nosso mouse, foi descoberto que o botão é normalmente abert
 **3. Retirada dos Botões**
    
 Para retirar os botões, utiliza-se solda, ferro de solda e um sugador de
-solda na parte posterior da placa. As figuras \ref{fig:mouse_botoes} à \ref{fig:mouse_post_0} demonstram como o mouse fica após a retirada dos
+solda na parte posterior da placa. As figuras abaixo demonstram como o mouse fica após a retirada dos
 botões.
  
 <p align="center"><img src="https://github.com/sensesunb/Possibilita_Projetos/blob/master/mouse_adaptado/pictures/mouse_com_botoes.jpg?raw=true" width="500">
